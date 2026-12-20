@@ -1,15 +1,15 @@
 {
   "apiId": "0xae78bc7cd03f5b73f286d8e90f3c3391c98fd0ebbc5fd58fea195abb1d4fbdf1",
   "apiName": "i10-smoke-6ef615bf6eba",
-  "attestationDigest": null,
-  "baselineHash": null,
-  "baselineVersion": null,
+  "attestationDigest": "0x68ea8aff794f5e64eb3e100847f203bfb630bdca900e4aeb10bed76ec4d52f3e",
+  "baselineHash": "0xa616613ec6474b2210d5b30db08b6a2b6b31b2a82a95e10081fae8703d0e9721",
+  "baselineVersion": "1",
   "deploymentId": "00404e48-b0a8-45c5-ad21-5905d15594a5",
-  "openApiHash": "0xa616613ec6474b2210d5b30db08b6a2b6b31b2a82a95e10081fae8703d0e9721",
-  "policyVersion": null,
-  "proposalId": null,
+  "openApiHash": "0xcb9eadc391918a0af21384c38308c5103ebda8406bc25b23cbd88ebef39f29e0",
+  "policyVersion": "1",
+  "proposalId": "1",
   "provider": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
-  "reportHash": null,
-  "strategyId": null,
-  "version": "1"
+  "reportHash": "0x7645025083930910c61029f9aa8660bc646ecf41cc58bebd4e160d1bf3c4f617",
+  "strategyId": "0x7312ae80b87db342b36c9002f858e246468ac3144738491a6db7c216117ff3a4",
+  "version": "2"
 }
