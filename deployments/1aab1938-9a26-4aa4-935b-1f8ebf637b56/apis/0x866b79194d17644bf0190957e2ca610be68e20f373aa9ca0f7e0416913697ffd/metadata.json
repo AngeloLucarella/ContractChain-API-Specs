@@ -1,0 +1,15 @@
+{
+  "apiId": "0x866b79194d17644bf0190957e2ca610be68e20f373aa9ca0f7e0416913697ffd",
+  "apiName": "i10-smoke-b6037738aa66",
+  "attestationDigest": null,
+  "baselineHash": null,
+  "baselineVersion": null,
+  "deploymentId": "1aab1938-9a26-4aa4-935b-1f8ebf637b56",
+  "openApiHash": "0xa616613ec6474b2210d5b30db08b6a2b6b31b2a82a95e10081fae8703d0e9721",
+  "policyVersion": null,
+  "proposalId": null,
+  "provider": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+  "reportHash": null,
+  "strategyId": null,
+  "version": "1"
+}
