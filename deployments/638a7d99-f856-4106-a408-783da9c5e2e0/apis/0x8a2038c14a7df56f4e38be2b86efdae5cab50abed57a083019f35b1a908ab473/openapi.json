@@ -134,7 +134,7 @@
   },
   "info": {
     "title": "ContractChain Payment Service",
-    "version": "2.0.0-alpha"
+    "version": "3.0.0-test-breaking"
   },
   "openapi": "3.1.0",
   "paths": {
@@ -160,47 +160,6 @@
         "summary": "Health",
         "tags": [
           "ops"
-        ]
-      }
-    },
-    "/payments": {
-      "post": {
-        "operationId": "create_payment_v2a_payments_post",
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/PaymentRequestV2A"
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "201": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/PaymentResponse"
-                }
-              }
-            },
-            "description": "Successful Response"
-          },
-          "422": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            },
-            "description": "Validation Error"
-          }
-        },
-        "summary": "Create Payment V2A",
-        "tags": [
-          "payments"
         ]
       }
     }

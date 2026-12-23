@@ -1,15 +1,15 @@
 {
   "apiId": "0x8a2038c14a7df56f4e38be2b86efdae5cab50abed57a083019f35b1a908ab473",
   "apiName": "payments-api",
-  "attestationDigest": "0xe992f7530e4ffa0750dc69924fa7827832efdab8a16b4023948fae80430a957b",
-  "baselineHash": "0x0857a7251f3408da6fd6ea04c9dd01593e4b112fc4b7f53bcdd5bc48ddd2bc19",
-  "baselineVersion": "1",
+  "attestationDigest": "0x274b69a09244383a6149f44ccd96a36d26d1ced0488567b37ca49753a260ec68",
+  "baselineHash": "0x3e997e095d11b8632f993eca76d5937166fd5734471004b1478944511a713f70",
+  "baselineVersion": "2",
   "deploymentId": "638a7d99-f856-4106-a408-783da9c5e2e0",
-  "openApiHash": "0x3e997e095d11b8632f993eca76d5937166fd5734471004b1478944511a713f70",
+  "openApiHash": "0xb900b5d811dafbba507fbeca58a6ef362ed33c1d1aa84a5a9c6e134fbe4bfa53",
   "policyVersion": "1",
-  "proposalId": "1",
+  "proposalId": "2",
   "provider": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
-  "reportHash": "0xa68321ec106250d23180b4cdd8a828f8cd2668c37e9a1b388895ed5d59dedfa1",
+  "reportHash": "0x5173ca2a20f81107d9e0b387b97be7c1aefaa59e86ca3cb0bf1d42150ef8d7f6",
   "strategyId": "0x7312ae80b87db342b36c9002f858e246468ac3144738491a6db7c216117ff3a4",
-  "version": "2"
+  "version": "3"
 }
