@@ -14,7 +14,7 @@
         "title": "HTTPValidationError",
         "type": "object"
       },
-      "PaymentRequestV1": {
+      "PaymentRequestV2A": {
         "additionalProperties": false,
         "properties": {
           "amount": {
@@ -22,6 +22,13 @@
             "exclusiveMinimum": 0.0,
             "title": "Amount",
             "type": "number"
+          },
+          "currency": {
+            "description": "Codice valuta ISO 4217 obbligatorio.",
+            "maxLength": 3,
+            "minLength": 3,
+            "title": "Currency",
+            "type": "string"
           },
           "orderId": {
             "description": "Identificativo dell'ordine.",
@@ -32,9 +39,10 @@
         },
         "required": [
           "orderId",
-          "amount"
+          "amount",
+          "currency"
         ],
-        "title": "PaymentRequestV1",
+        "title": "PaymentRequestV2A",
         "type": "object"
       },
       "PaymentResponse": {
@@ -126,7 +134,7 @@
   },
   "info": {
     "title": "ContractChain Payment Service",
-    "version": "1.0.0"
+    "version": "2.0.0-alpha"
   },
   "openapi": "3.1.0",
   "paths": {
@@ -157,12 +165,12 @@
     },
     "/payments": {
       "post": {
-        "operationId": "create_payment_v1_payments_post",
+        "operationId": "create_payment_v2a_payments_post",
         "requestBody": {
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/PaymentRequestV1"
+                "$ref": "#/components/schemas/PaymentRequestV2A"
               }
             }
           },
@@ -190,7 +198,7 @@
             "description": "Validation Error"
           }
         },
-        "summary": "Create Payment V1",
+        "summary": "Create Payment V2A",
         "tags": [
           "payments"
         ]
