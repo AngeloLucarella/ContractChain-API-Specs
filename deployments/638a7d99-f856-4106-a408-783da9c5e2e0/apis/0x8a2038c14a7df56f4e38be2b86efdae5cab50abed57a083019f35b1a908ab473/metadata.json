@@ -1,0 +1,15 @@
+{
+  "apiId": "0x8a2038c14a7df56f4e38be2b86efdae5cab50abed57a083019f35b1a908ab473",
+  "apiName": "payments-api",
+  "attestationDigest": null,
+  "baselineHash": null,
+  "baselineVersion": null,
+  "deploymentId": "638a7d99-f856-4106-a408-783da9c5e2e0",
+  "openApiHash": "0x0857a7251f3408da6fd6ea04c9dd01593e4b112fc4b7f53bcdd5bc48ddd2bc19",
+  "policyVersion": null,
+  "proposalId": null,
+  "provider": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+  "reportHash": null,
+  "strategyId": null,
+  "version": "1"
+}
